@@ -6,6 +6,8 @@ for tag `vX.Y.Z`.
 
 ## [Unreleased]
 
+## [0.3.0] - 2026-11-30
+
 ### Added
 - `dev-standards` skill (**minor**): City development standards as numbered MUST/SHOULD rules for
   git workflow and releases (GIT-), web accessibility (A11Y-) and file formatting (FMT-), with the
